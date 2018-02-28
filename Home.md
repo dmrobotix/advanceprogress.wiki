@@ -1,23 +1,24 @@
 #Project Description
 ***
-#Project Tree
+# Project Tree
 ***
-#Features
+# Features
 ***
-#New Feature Suggestions
+# New Feature Suggestions
 ***
-#Backend
-##Databases
-##Laravel
-##Front-End
-##User Authentication
+# Backend
+## Databases
+## Laravel
+## Front-End
+## User Authentication
+## Vue
 
 ***
 
-#Consistent Practices 
- ##Variables
+# Consistent Practices 
+ ## Variables
  ## Classes
  ## Models
-##Blade
+## Blade
 ## CSS
 ***
